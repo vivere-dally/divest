@@ -65,6 +65,9 @@ imageAttributes(images[[i]])
 ## $imagingFrequency
 ## [1] 63.68285
 ## 
+## $institutionalDepartmentName
+## [1] "None"
+## 
 ## $patientPosition
 ## [1] "HFS"
 ## 
@@ -83,6 +86,9 @@ imageAttributes(images[[i]])
 ## $sequenceVariant
 ## [1] "SK\\SP"
 ## 
+## $pulseSequenceType
+## [1] "Spin Echo EPI"
+## 
 ## $scanOptions
 ## [1] "FS"
 ## 
@@ -90,7 +96,7 @@ imageAttributes(images[[i]])
 ## [1] "ep_b2000#16"
 ## 
 ## $imageType
-## [1] "ORIGINAL" "PRIMARY"  "M"        "ND"       "NORM"    
+## [1] "ORIGINAL"  "PRIMARY"   "M"         "ND"        "NORM"      "MAGNITUDE"
 ## 
 ## $nonlinearGradientCorrection
 ## [1] FALSE
@@ -159,7 +165,7 @@ imageAttributes(images[[i]])
 ## [1] "dcm2niix"
 ## 
 ## $conversionSoftwareVersion
-## [1] "v1.0.20241001"
+## [1] "v1.0.20261029"
 ```
 
 If desired, functions from the `RNifti` package can be used to inspect and modify the details of the converted NIfTI image, or to write it to file.
