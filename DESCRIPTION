@@ -17,6 +17,7 @@ Suggests: jsonlite, tinytest, covr
 Description: Provides tools to sort DICOM-format medical image files, and
     convert them to NIfTI-1 format.
 License: BSD_3_clause + file LICENCE
+SystemRequirements: zlib
 URL: https://github.com/jonclayden/divest
 BugReports: https://github.com/jonclayden/divest/issues
 Encoding: UTF-8
